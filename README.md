@@ -55,3 +55,6 @@ GitHub : @mahdiboom18
 - Python 3
 - Outils d'intelligence artificielle générative pour l'aide à la rédaction
   et à la structuration, avec relecture et validation par l'auteur.
+
+
+Dernière mise à jour : 21 décembre 2026.
